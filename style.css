@@ -367,7 +367,7 @@ h3 { font-weight: 800; letter-spacing: -.01em; }
 .scenario__safe { margin-top: auto; padding: 12px 14px; border-radius: 14px; background: rgba(255,255,255,.08); color: #fff; font-weight: 700; }
 .scenario__safe .ic { color: var(--gold); }
 
-.roles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.roles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .role { position: relative; padding: 22px 20px; border-radius: 22px; background: var(--mist); display: flex; flex-direction: column; gap: 8px; }
 .role__n { display: inline-grid; place-items: center; width: 56px; height: 56px; border-radius: 16px; background: var(--navy); color: #fff; font-size: 22px; font-weight: 900; margin-bottom: 4px; }
 .role h3 { font-size: 25px; line-height: 1.1; }
