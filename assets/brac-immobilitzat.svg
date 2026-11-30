@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="t"><title id="t">Braç immobilitzat provisionalment amb un mocador triangular</title>
+<rect width="400" height="400" rx="28" fill="#F3F6FA"/>
+<path d="M104 160Q200 128 296 160L322 400H78Z" fill="#14305A"/>
+<rect x="182" y="104" width="36" height="44" rx="10" fill="#F4C9A8"/>
+<circle cx="200" cy="74" r="42" fill="#F4C9A8"/>
+<path d="M158 72Q160 28 200 30Q242 28 244 72Q232 50 200 50Q170 50 158 72Z" fill="#0B1F3A"/>
+<path d="M110 160Q86 170 82 210L76 330Q76 344 90 344Q103 344 104 330L118 222Z" fill="#14305A"/>
+<circle cx="90" cy="352" r="15" fill="#F4C9A8"/>
+<path d="M288 158Q318 168 320 206L322 268Q322 288 300 288Q280 288 280 268L276 206Z" fill="#1D3E6E"/>
+<rect x="160" y="244" width="150" height="30" rx="15" fill="#F4C9A8"/>
+<circle cx="160" cy="258" r="17" fill="#F4C9A8"/>
+<path d="M148 250h-10M147 258h-12M148 266h-10" stroke="#D9A47E" stroke-width="3" stroke-linecap="round"/>
+<rect x="196" y="262" width="104" height="14" rx="7" fill="#9FC3E8"/>
+<g stroke-linecap="round" fill="none">
+<path d="M182 236Q174 170 190 132" stroke="#C9D3E0" stroke-width="22"/>
+<path d="M316 238Q306 172 214 128" stroke="#C9D3E0" stroke-width="22"/>
+<path d="M182 236Q174 170 190 132" stroke="#fff" stroke-width="17"/>
+<path d="M316 238Q306 172 214 128" stroke="#fff" stroke-width="17"/>
+</g>
+<circle cx="200" cy="130" r="12" fill="#fff" stroke="#C9D3E0" stroke-width="3"/>
+<path d="M326 232L180 226L176 296L318 302Z" fill="#fff" stroke="#C9D3E0" stroke-width="3" stroke-linejoin="round"/>
+<path d="M200 236l-2 54M240 236l-2 58M280 236l-2 60" stroke="#E4EAF2" stroke-width="2"/>
+<g transform="translate(160 214)"><circle r="14" fill="#1B8A5A"/><path d="M-6 0l4 4 8-9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

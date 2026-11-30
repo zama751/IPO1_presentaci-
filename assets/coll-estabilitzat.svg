@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" role="img" aria-labelledby="t"><title id="t">Persona estirada amb el cap i el coll estabilitzats per un socorredor</title>
+<rect width="560" height="280" rx="24" fill="#F3F6FA"/>
+<path d="M20 236H540" stroke="#C9D3E0" stroke-width="3" stroke-linecap="round"/>
+<rect x="372" y="196" width="160" height="34" rx="17" fill="#3A5A86"/>
+<rect x="520" y="188" width="18" height="44" rx="8" fill="#0B1F3A"/>
+<rect x="150" y="188" width="236" height="46" rx="23" fill="#14305A"/>
+<rect x="190" y="216" width="150" height="16" rx="8" fill="#F4C9A8"/>
+<rect x="146" y="198" width="20" height="24" rx="6" fill="#F4C9A8"/>
+<circle cx="128" cy="206" r="28" fill="#F4C9A8"/>
+<path d="M100 204Q100 178 126 178Q112 186 108 210Z" fill="#0B1F3A"/>
+<ellipse cx="138" cy="208" rx="54" ry="42" fill="none" stroke="#E11D2E" stroke-width="3" stroke-dasharray="7 6"/>
+<path d="M28 214H98L102 236H24Z" fill="#0B1F3A"/>
+<path d="M38 124Q60 114 84 124L94 214H30Z" fill="#E11D2E"/>
+<path d="M50 150H72M61 139V161" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<circle cx="62" cy="98" r="24" fill="#F4C9A8"/>
+<path d="M38 96Q40 70 62 72Q84 70 86 96Q76 84 62 84Q48 84 38 96Z" fill="#0B1F3A"/>
+<g stroke="#F4C9A8" stroke-width="14" stroke-linecap="round" fill="none">
+<path d="M80 132Q102 150 110 180"/>
+<path d="M72 138Q96 196 112 230"/>
+</g>
+<ellipse cx="111" cy="184" rx="10" ry="13" fill="#E9B48E"/>
+<ellipse cx="114" cy="228" rx="10" ry="13" fill="#E9B48E"/>
+</svg>

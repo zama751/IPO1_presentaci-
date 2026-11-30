@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" role="img" aria-labelledby="t"><title id="t">Fractura oberta: gasa estèril sobre la ferida i pressió al voltant, mai sobre l'os</title>
+<defs>
+<g id="l"><rect x="86" y="158" width="92" height="24" rx="4"/><circle cx="88" cy="160" r="15"/><circle cx="88" cy="180" r="15"/></g>
+<g id="r"><rect x="182" y="158" width="92" height="24" rx="4"/><circle cx="272" cy="160" r="15"/><circle cx="272" cy="180" r="15"/></g>
+<pattern id="g" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 0H8M0 0V8" stroke="#C9D3E0" stroke-width="1"/></pattern>
+<marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0B1F3A"/></marker>
+</defs>
+<rect width="360" height="300" rx="24" fill="#F3F6FA"/>
+<rect x="52" y="115" width="256" height="110" rx="55" fill="#F4C9A8" fill-opacity=".9" stroke="#D9A47E" stroke-width="3"/>
+<ellipse cx="202" cy="117" rx="22" ry="8" fill="#B3122A"/>
+<use href="#l" fill="#C8B994" stroke="#C8B994" stroke-width="5"/><use href="#l" fill="#FBF6EA"/>
+<g transform="rotate(38 274 170)"><use href="#r" fill="#C8B994" stroke="#C8B994" stroke-width="5"/><use href="#r" fill="#FBF6EA"/></g>
+<g transform="rotate(-4 202 100)">
+<rect x="160" y="70" width="84" height="52" rx="6" fill="#fff" fill-opacity=".93" stroke="#9FB0C6" stroke-width="2"/>
+<rect x="160" y="70" width="84" height="52" rx="6" fill="url(#g)" opacity=".7"/>
+</g>
+<g stroke="#0B1F3A" stroke-width="5" stroke-linecap="round" marker-end="url(#a)">
+<path d="M138 52V104"/><path d="M266 52V104"/>
+</g>
+<g font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-weight="700" font-size="14" fill="#0B1F3A" text-anchor="middle">
+<text x="138" y="40">PRESSIÓ</text><text x="266" y="40">PRESSIÓ</text>
+<text x="202" y="56" fill="#1B5FB3">GASA ESTÈRIL</text>
+</g>
+<g transform="translate(202 262)"><rect x="-108" y="-16" width="216" height="32" rx="16" fill="#E11D2E"/><text y="5" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="14" font-weight="800" fill="#fff">MAI SOBRE L'OS EXPOSAT</text></g>
+</svg>

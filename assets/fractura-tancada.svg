@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="t"><title id="t">Fractura tancada: os trencat amb la pell intacta</title>
+<defs><g id="b"><rect x="56" y="138" width="188" height="24" rx="12"/><circle cx="58" cy="140" r="15"/><circle cx="58" cy="160" r="15"/><circle cx="242" cy="140" r="15"/><circle cx="242" cy="160" r="15"/></g></defs>
+<rect width="300" height="300" rx="24" fill="#F3F6FA"/>
+<rect x="22" y="95" width="256" height="110" rx="55" fill="#F4C9A8" fill-opacity=".9" stroke="#D9A47E" stroke-width="3"/>
+<ellipse cx="150" cy="150" rx="62" ry="46" fill="#E11D2E" opacity=".12"/>
+<use href="#b" fill="#C8B994" stroke="#C8B994" stroke-width="5"/>
+<use href="#b" fill="#FBF6EA"/>
+<polyline points="146,134 156,143 145,151 156,159 147,167" fill="none" stroke="#E11D2E" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(150 62)"><circle r="16" fill="#1B8A5A"/><path d="M-7 0l5 5 9-10" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M150 80v14" stroke="#1B8A5A" stroke-width="2.5" stroke-dasharray="3 3"/>
+</svg>
